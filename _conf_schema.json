@@ -1,0 +1,41 @@
+{
+  "buffer_size_limit": {
+    "description": "最近对话缓冲区的消息条数上限",
+    "type": "int",
+    "default": 50,
+    "hint": "缓冲区最多保留的消息条数（1回合=2条）。建议设为自动整理阈值的 2 倍以上，防止整理前数据丢失。"
+  },
+  "consolidate_threshold": {
+    "description": "自动整理记忆的时间间隔（如 12h, 1h30m, 15s），设为 0 禁用",
+    "type": "string",
+    "default": "12h",
+    "hint": "支持格式如 '12h', '1h30m', '30s'。设为 '0' 则禁用。即使时间到了，也需积累至少 6 条对话才会整理。"
+  },
+  "auto_consolidate_buffer_count": {
+    "description": "当缓冲区消息达到此数量时强制触发自动整理",
+    "type": "int",
+    "default": 30,
+    "hint": "缓冲区达到此条数时自动整理。15 次对话往返 = 30 条。"
+  },
+  "memory_max_length": {
+    "description": "长期记忆的最大字符长度",
+    "type": "int",
+    "default": 400,
+    "hint": "LLM 整理后的记忆内容最大长度限制"
+  },
+  "max_todo_injection": {
+    "description": "System Prompt 中注入的待办事项最大条数",
+    "type": "int",
+    "default": 5
+  },
+  "max_memo_injection": {
+    "description": "System Prompt 中注入的备忘录最大条数",
+    "type": "int",
+    "default": 3
+  },
+  "cache_timeout": {
+    "description": "用户记忆在内存中的缓存深度（秒），超时后将从内存卸载（已保存至磁盘），0 为永不卸载",
+    "type": "int",
+    "default": 3600
+  }
+}

@@ -1,0 +1,7 @@
+name: SimpleMemory
+desc: 基于滚动摘要的轻量级长期记忆插件，无需向量数据库
+author: Yachiyo
+version: 1.0.0
+repo: https://github.com/yourusername/astrbot_plugin_simplememory
+display_name: 简易记忆
+
